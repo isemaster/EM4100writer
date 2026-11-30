@@ -1,0 +1,22 @@
+# Arduino IDE и сборка
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.sym
+*.eep
+*.d
+*.o
+
+# VS Code / PlatformIO
+.vscode/
+.platformio/
+*.code-workspace
+
+# резервные копии и мусор
+*.bak
+*~
+Thumbs.db
+desktop.ini
